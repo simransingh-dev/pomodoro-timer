@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Focus Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🍅 Focus Timer</h1>
+
+  <button class="toggle" onclick="toggleTheme()">🌙</button>
+
+  <!-- timer circle -->
+  <div class="circle">
+    <svg>
+      <defs>
+        <linearGradient id="gradientStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#00e5ff"/>
+          <stop offset="100%" stop-color="#7c4dff"/>
+        </linearGradient>
+      </defs>
+
+      <circle cx="120" cy="120" r="100"></circle>
+      <circle cx="120" cy="120" r="100" id="progress"></circle>
+    </svg>
+
+    <div id="timer">25:00</div>
+  </div>
+
+  <!-- Modes -->
+  <div class="mode">
+    <button onclick="setFocus()">Focus</button>
+    <button onclick="setBreak()">Break</button>
+  </div>
+
+  <!-- Controls -->
+  <div class="buttons">
+    <button class="start" onclick="startTimer()">Start</button>
+    <button class="pause" onclick="pauseTimer()">Pause</button>
+    <button class="reset" onclick="resetTimer()">Reset</button>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats">
+    🔥 Sessions: <span id="sessions">0</span>
+  </div>
+
+  <!-- SOUND -->
+  <audio id="alarm" src="https://actions.google.com/sounds/v1/alarms/alarm_clock.ogg"></audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
